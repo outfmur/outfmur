@@ -1,14 +1,14 @@
-<h1 align="center">Jeffrey Yang</h1>h1>
+<h1 align="center">Jeffrey Yang</h1>
 
 <p align="center">
-  <b>Industrial Channel Builder for Go-Global Brands · Hands-on AI Builder · FDE / Advisory</b>b><br/>
+  <b>Industrial Channel Builder for Go-Global Brands · Hands-on AI Builder · FDE / Advisory</b><br/>
   Shanghai, China · Chinese (native) · English (near-native)
-</p>p>
+</p>
 
 <p align="center">
-  <a href="https://www.serendipath.com">🌐 SerendiPath</a>a> ·
-  <a href="https://www.linkedin.com/in/jyang960">💼 LinkedIn</a>a>
-</p>p>
+  <a href="https://www.serendipath.com">🌐 SerendiPath</a> ·
+  <a href="https://www.linkedin.com/in/jyang960">💼 LinkedIn</a>
+</p>
 
 ---
 
