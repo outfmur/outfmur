@@ -45,5 +45,3 @@ Open to full-time roles as well as contract, fractional and advisory work. Remot
 ## 📫 Contact
 
 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/jyang960).
-</b>
-
