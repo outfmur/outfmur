@@ -16,7 +16,7 @@ Hi, I'm Jeffrey. I spent 14 years on the brand side building industrial distribu
 
 ## 🏭 Industrial channels and going global
 
-- **ABB Drives, Regional Manager, East & Central China.** Grew the region's drives sales from zero to ~RMB 600M a year, about half of ABB China's national drives sales. Built coverage through direct sales, distribution, OEMs and system integrators.
+- **ABB Drives, Regional Manager, East & Central China.** Grew the region's drives sales from zero to about half of ABB China's national drives sales. Built coverage through direct sales, distribution, OEMs and system integrators.
 - **A channel that lasted.** Distributors I recruited in my first years are still ABB drives' leading partners in China. Zheda Donghua, one of them, is ABB's #1 drives distributor nationally.
 - **Emotron AB, Chief Representative China.** A little-known Swedish brand that couldn't enter China through direct sales, distribution or OEM. I designed a technology-transfer / licensed local-assembly partnership instead, and revenue grew from ~RMB 2M to ~RMB 100M in three years.
 - **What I offer Chinese industrial brands going global:** the principal's playbook for what a brand must give its distributors before they commit, such as stock credit, spares, service, technical support and customs handling. This covers channel design, distributor policy and partner selection.
