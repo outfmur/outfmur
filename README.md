@@ -34,6 +34,17 @@ SerendiPath is an AI job-search platform that aggregates employer job postings, 
 
 > The SerendiPath source code is private. The public repos here are small, standalone demos of the same techniques, built on synthetic or public data.
 
+## 📂 Public work
+
+**AI coding agents in practice**
+- [ai-agent-handoff-kit](https://github.com/outfmur/ai-agent-handoff-kit): how I hand long-running project work to AI coding agents round by round and review each round. Prompt templates, a review checklist and a status-table checker.
+
+**AI evaluation**
+- [llm-eval-goldset-demo](https://github.com/outfmur/llm-eval-goldset-demo): evaluate LLM scoring against a hand-labeled gold set and catch regressions, on synthetic data.
+
+**Job and skills taxonomy**
+- [serendipath-methodology](https://github.com/outfmur/serendipath-methodology): how SerendiPath classifies jobs, occupations and skills.
+
 ## 🧰 What I can help with
 
 - **Forward-deployed engineering / AI solutions:** from scoping an industrial AI use case with the business owner to a working proof of concept in production.
