@@ -34,7 +34,7 @@ SerendiPath is an AI job-search platform that aggregates employer job postings, 
 
 > The SerendiPath source code is private. The public repos here are small, standalone demos of the same techniques, built on synthetic or public data.
 
-## 📂 Public work
+## 📂 Projects and write-ups
 
 **AI coding agents in practice**
 - [ai-agent-handoff-kit](https://github.com/outfmur/ai-agent-handoff-kit): how I hand long-running project work to AI coding agents round by round and review each round. Prompt templates, a review checklist and a status-table checker.
